@@ -1,0 +1,11 @@
+Model,Proxy Top-1 match (%),Proxy Top-5 match (%),Feature dimensions
+Swin-T,17.72,45.69,768
+InceptionV3,15.98,38.79,2048
+ResNet50,15.25,39.41,2048
+EfficientNet-B0,15.15,39.41,1280
+ConvNeXt-Tiny,14.56,36.85,768
+RegNet-Y-400MF,12.92,35.04,440
+VGG16,12.79,34.16,4096
+MobileNetV3-Large,12.46,34.52,1280
+DenseNet121,11.8,34.12,1024
+ResNet18,10.59,29.95,512
