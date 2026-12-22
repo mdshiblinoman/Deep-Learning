@@ -1,0 +1,458 @@
+image_index,image_path,true_class,before_prediction,after_prediction
+2960,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_855.jpg,Plastic,Plastic,Plastic
+2368,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_321.jpg,Plastic,Metal,Plastic
+1490,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_693.jpg,Metal,Metal,Metal
+1560,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_756.jpg,Metal,Metal,Metal
+230,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_306.jpg,Food Organics,Food Organics,Food Organics
+1946,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_392.jpg,Paper,Paper,Paper
+2846,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_752.jpg,Plastic,Plastic,Plastic
+937,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_195.jpg,Metal,Metal,Metal
+834,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_101.jpg,Metal,Metal,Metal
+503,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_182.jpg,Glass,Glass,Glass
+2422,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_370.jpg,Plastic,Paper,Plastic
+1590,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_783.jpg,Metal,Plastic,Metal
+1298,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_52.jpg,Metal,Metal,Metal
+2548,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_484.jpg,Plastic,Plastic,Plastic
+919,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_179.jpg,Metal,Metal,Metal
+1343,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_560.jpg,Metal,Plastic,Metal
+1164,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_4.jpg,Metal,Metal,Metal
+205,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_284.jpg,Food Organics,Food Organics,Food Organics
+1289,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_511.jpg,Metal,Metal,Metal
+499,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_179.jpg,Glass,Plastic,Glass
+1222,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_451.jpg,Metal,Metal,Metal
+32,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_128.jpg,Food Organics,Food Organics,Food Organics
+2643,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_57.jpg,Plastic,Metal,Metal
+2540,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_477.jpg,Plastic,Plastic,Plastic
+2316,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_275.jpg,Plastic,Plastic,Plastic
+1252,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_479.jpg,Metal,Metal,Metal
+3027,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_915.jpg,Plastic,Paper,Plastic
+1176,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_41.jpg,Metal,Metal,Metal
+226,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_302.jpg,Food Organics,Food Organics,Food Organics
+1469,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_674.jpg,Metal,Metal,Metal
+2465,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_409.jpg,Plastic,Plastic,Plastic
+2020,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_459.jpg,Paper,Paper,Paper
+700,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_36.jpg,Glass,Plastic,Plastic
+2567,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_500.jpg,Plastic,Plastic,Plastic
+443,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_128.jpg,Glass,Glass,Glass
+1121,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_360.jpg,Metal,Metal,Metal
+2798,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_709.jpg,Plastic,Glass,Plastic
+524,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_200.jpg,Glass,Glass,Glass
+2652,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_578.jpg,Plastic,Plastic,Plastic
+659,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_322.jpg,Glass,Glass,Glass
+2374,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_327.jpg,Plastic,Metal,Metal
+858,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_123.jpg,Metal,Metal,Metal
+1455,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_661.jpg,Metal,Metal,Metal
+2773,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_687.jpg,Plastic,Plastic,Plastic
+2494,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_435.jpg,Plastic,Plastic,Plastic
+449,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_133.jpg,Glass,Glass,Glass
+2212,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_181.jpg,Plastic,Plastic,Plastic
+1611,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_90.jpg,Metal,Paper,Metal
+1356,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_572.jpg,Metal,Metal,Metal
+259,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_332.jpg,Food Organics,Food Organics,Food Organics
+995,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_247.jpg,Metal,Metal,Metal
+1206,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_437.jpg,Metal,Metal,Metal
+1216,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_446.jpg,Metal,Glass,Metal
+2361,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_315.jpg,Plastic,Plastic,Plastic
+1061,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_306.jpg,Metal,Metal,Metal
+1871,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_324.jpg,Paper,Paper,Paper
+1053,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_3.jpg,Metal,Metal,Metal
+2999,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_890.jpg,Plastic,Paper,Plastic
+2741,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_658.jpg,Plastic,Plastic,Plastic
+426,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_112.jpg,Glass,Glass,Glass
+1384,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_598.jpg,Metal,Metal,Metal
+2964,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_859.jpg,Plastic,Plastic,Plastic
+1354,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_570.jpg,Metal,Metal,Metal
+2832,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_74.jpg,Plastic,Plastic,Metal
+537,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_212.jpg,Glass,Glass,Glass
+1,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_10.jpg,Food Organics,Food Organics,Food Organics
+121,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_208.jpg,Food Organics,Food Organics,Food Organics
+1998,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_439.jpg,Paper,Plastic,Paper
+2264,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_228.jpg,Plastic,Plastic,Plastic
+1647,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_122.jpg,Paper,Paper,Paper
+1475,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_68.jpg,Metal,Metal,Metal
+639,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_304.jpg,Glass,Glass,Glass
+105,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_194.jpg,Food Organics,Food Organics,Food Organics
+2703,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_623.jpg,Plastic,Plastic,Plastic
+276,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_348.jpg,Food Organics,Food Organics,Food Organics
+1126,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_365.jpg,Metal,Metal,Metal
+803,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_74.jpg,Glass,Glass,Glass
+200,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_28.jpg,Food Organics,Food Organics,Food Organics
+2122,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_10.jpg,Plastic,Plastic,Plastic
+2215,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_184.jpg,Plastic,Plastic,Plastic
+3030,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_918.jpg,Plastic,Glass,Glass
+2000,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_440.jpg,Paper,Paper,Paper
+2254,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_219.jpg,Plastic,Metal,Metal
+217,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_295.jpg,Food Organics,Food Organics,Food Organics
+2400,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_350.jpg,Plastic,Plastic,Plastic
+2587,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_519.jpg,Plastic,Plastic,Plastic
+2861,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_766.jpg,Plastic,Plastic,Metal
+88,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_179.jpg,Food Organics,Food Organics,Food Organics
+1002,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_253.jpg,Metal,Metal,Metal
+2204,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_174.jpg,Plastic,Plastic,Plastic
+934,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_192.jpg,Metal,Paper,Metal
+1515,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_715.jpg,Metal,Metal,Metal
+1151,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_388.jpg,Metal,Metal,Metal
+264,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_337.jpg,Food Organics,Food Organics,Food Organics
+1024,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_273.jpg,Metal,Metal,Metal
+1479,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_683.jpg,Metal,Metal,Metal
+1434,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_642.jpg,Metal,Metal,Metal
+656,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_32.jpg,Glass,Glass,Glass
+987,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_24.jpg,Metal,Paper,Metal
+130,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_216.jpg,Food Organics,Food Organics,Food Organics
+2406,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_356.jpg,Plastic,Metal,Metal
+2042,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_479.jpg,Paper,Paper,Paper
+633,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_3.jpg,Glass,Metal,Glass
+762,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_415.jpg,Glass,Glass,Glass
+2432,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_38.jpg,Plastic,Plastic,Plastic
+2278,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_240.jpg,Plastic,Metal,Metal
+1347,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_564.jpg,Metal,Metal,Metal
+1825,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_283.jpg,Paper,Paper,Paper
+830,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_99.jpg,Glass,Glass,Glass
+1571,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_766.jpg,Metal,Metal,Metal
+2373,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_326.jpg,Plastic,Plastic,Plastic
+2923,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_821.jpg,Plastic,Plastic,Plastic
+2481,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_423.jpg,Plastic,Plastic,Plastic
+2971,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_865.jpg,Plastic,Plastic,Plastic
+2787,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_7.jpg,Plastic,Plastic,Plastic
+1100,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_341.jpg,Metal,Glass,Metal
+2519,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_458.jpg,Plastic,Glass,Plastic
+3038,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_96.jpg,Plastic,Plastic,Plastic
+728,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_385.jpg,Glass,Plastic,Glass
+1148,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_385.jpg,Metal,Metal,Metal
+2795,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_706.jpg,Plastic,Plastic,Plastic
+2610,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_54.jpg,Plastic,Paper,Paper
+568,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_240.jpg,Glass,Glass,Glass
+1826,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_284.jpg,Paper,Paper,Paper
+751,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_405.jpg,Glass,Plastic,Glass
+149,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_233.jpg,Food Organics,Food Organics,Food Organics
+365,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_58.jpg,Food Organics,Metal,Food Organics
+2055,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_490.jpg,Paper,Paper,Paper
+2854,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_76.jpg,Plastic,Plastic,Plastic
+2057,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_492.jpg,Paper,Metal,Paper
+1454,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_660.jpg,Metal,Metal,Metal
+872,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_136.jpg,Metal,Metal,Metal
+1159,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_395.jpg,Metal,Metal,Metal
+2007,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_447.jpg,Paper,Plastic,Paper
+2601,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_531.jpg,Plastic,Plastic,Plastic
+169,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_251.jpg,Food Organics,Food Organics,Food Organics
+2032,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_47.jpg,Paper,Plastic,Paper
+1666,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_14.jpg,Paper,Paper,Paper
+454,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_138.jpg,Glass,Glass,Glass
+2199,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_17.jpg,Plastic,Glass,Plastic
+941,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_199.jpg,Metal,Plastic,Metal
+1304,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_525.jpg,Metal,Metal,Metal
+1629,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_106.jpg,Paper,Paper,Paper
+2981,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_874.jpg,Plastic,Plastic,Plastic
+252,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_326.jpg,Food Organics,Food Organics,Food Organics
+2575,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_508.jpg,Plastic,Plastic,Plastic
+685,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_346.jpg,Glass,Glass,Glass
+998,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_25.jpg,Metal,Metal,Metal
+1834,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_291.jpg,Paper,Paper,Paper
+821,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_90.jpg,Glass,Paper,Metal
+649,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_313.jpg,Glass,Plastic,Glass
+420,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_107.jpg,Glass,Paper,Glass
+637,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_302.jpg,Glass,Glass,Glass
+1046,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_293.jpg,Metal,Metal,Metal
+2895,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_797.jpg,Plastic,Plastic,Metal
+2700,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_620.jpg,Plastic,Plastic,Plastic
+2221,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_19.jpg,Plastic,Plastic,Plastic
+2019,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_458.jpg,Paper,Plastic,Paper
+64,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_157.jpg,Food Organics,Food Organics,Food Organics
+2162,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_136.jpg,Plastic,Plastic,Plastic
+1891,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_342.jpg,Paper,Paper,Paper
+2899,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_80.jpg,Plastic,Plastic,Plastic
+496,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_176.jpg,Glass,Glass,Glass
+52,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_146.jpg,Food Organics,Food Organics,Food Organics
+1577,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_771.jpg,Metal,Metal,Metal
+2704,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_624.jpg,Plastic,Glass,Plastic
+2663,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_588.jpg,Plastic,Plastic,Plastic
+2674,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_598.jpg,Plastic,Plastic,Plastic
+1653,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_128.jpg,Paper,Paper,Paper
+2728,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_646.jpg,Plastic,Plastic,Plastic
+2473,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_416.jpg,Plastic,Plastic,Plastic
+837,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_104.jpg,Metal,Metal,Metal
+2274,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_237.jpg,Plastic,Glass,Plastic
+350,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_44.jpg,Food Organics,Food Organics,Food Organics
+408,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_97.jpg,Food Organics,Plastic,Food Organics
+156,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_24.jpg,Food Organics,Food Organics,Food Organics
+1003,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_254.jpg,Metal,Metal,Metal
+1614,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_93.jpg,Metal,Glass,Metal
+2778,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_691.jpg,Plastic,Plastic,Plastic
+1520,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_72.jpg,Metal,Metal,Metal
+897,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_159.jpg,Metal,Metal,Metal
+557,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_230.jpg,Glass,Glass,Glass
+2901,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_801.jpg,Plastic,Plastic,Plastic
+2281,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_243.jpg,Plastic,Plastic,Metal
+1936,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_383.jpg,Paper,Paper,Paper
+2807,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_717.jpg,Plastic,Plastic,Plastic
+2261,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_225.jpg,Plastic,Plastic,Plastic
+256,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_33.jpg,Food Organics,Food Organics,Food Organics
+1069,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_313.jpg,Metal,Metal,Metal
+344,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_409.jpg,Food Organics,Food Organics,Food Organics
+1334,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_552.jpg,Metal,Metal,Metal
+1994,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_435.jpg,Paper,Plastic,Glass
+555,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_229.jpg,Glass,Glass,Glass
+687,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_348.jpg,Glass,Glass,Glass
+1066,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_310.jpg,Metal,Metal,Metal
+2805,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_715.jpg,Plastic,Plastic,Plastic
+1364,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_58.jpg,Metal,Metal,Metal
+4,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_102.jpg,Food Organics,Food Organics,Food Organics
+106,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_195.jpg,Food Organics,Food Organics,Food Organics
+525,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_201.jpg,Glass,Glass,Glass
+1553,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_75.jpg,Metal,Metal,Metal
+1627,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_104.jpg,Paper,Paper,Paper
+1059,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_304.jpg,Metal,Metal,Metal
+13,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_110.jpg,Food Organics,Food Organics,Plastic
+2089,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_70.jpg,Paper,Paper,Paper
+1373,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_588.jpg,Metal,Paper,Metal
+689,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_35.jpg,Glass,Glass,Glass
+614,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_282.jpg,Glass,Glass,Glass
+2431,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_379.jpg,Plastic,Plastic,Plastic
+214,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_292.jpg,Food Organics,Food Organics,Food Organics
+2046,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_482.jpg,Paper,Paper,Paper
+422,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_109.jpg,Glass,Glass,Glass
+2193,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_164.jpg,Plastic,Plastic,Plastic
+2738,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_655.jpg,Plastic,Food Organics,Plastic
+855,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_120.jpg,Metal,Glass,Metal
+267,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_34.jpg,Food Organics,Food Organics,Food Organics
+1610,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_9.jpg,Metal,Metal,Metal
+1402,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_613.jpg,Metal,Metal,Metal
+339,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_404.jpg,Food Organics,Food Organics,Food Organics
+54,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_148.jpg,Food Organics,Food Organics,Food Organics
+2418,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_367.jpg,Plastic,Plastic,Plastic
+2474,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_417.jpg,Plastic,Metal,Metal
+458,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_141.jpg,Glass,Glass,Glass
+2527,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_465.jpg,Plastic,Plastic,Plastic
+1278,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_501.jpg,Metal,Paper,Metal
+1894,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_345.jpg,Paper,Paper,Plastic
+319,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_387.jpg,Food Organics,Food Organics,Food Organics
+1199,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_430.jpg,Metal,Metal,Metal
+657,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_320.jpg,Glass,Plastic,Glass
+1958,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_402.jpg,Paper,Paper,Paper
+2237,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_203.jpg,Plastic,Plastic,Plastic
+1824,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_282.jpg,Paper,Paper,Paper
+836,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_103.jpg,Metal,Metal,Metal
+2066,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_50.jpg,Paper,Paper,Paper
+2384,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_336.jpg,Plastic,Plastic,Metal
+189,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_27.jpg,Food Organics,Food Organics,Food Organics
+1561,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_757.jpg,Metal,Metal,Metal
+2591,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_522.jpg,Plastic,Plastic,Plastic
+2501,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_441.jpg,Plastic,Plastic,Plastic
+663,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_326.jpg,Glass,Metal,Metal
+2014,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_453.jpg,Paper,Paper,Paper
+2986,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_879.jpg,Plastic,Plastic,Plastic
+1403,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_614.jpg,Metal,Metal,Metal
+2953,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_849.jpg,Plastic,Plastic,Plastic
+2300,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_260.jpg,Plastic,Glass,Plastic
+1352,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_569.jpg,Metal,Metal,Metal
+801,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_72.jpg,Glass,Glass,Glass
+682,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_343.jpg,Glass,Glass,Glass
+1232,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_460.jpg,Metal,Metal,Metal
+721,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_379.jpg,Glass,Glass,Glass
+1794,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_255.jpg,Paper,Paper,Paper
+2951,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_847.jpg,Plastic,Plastic,Plastic
+2407,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_357.jpg,Plastic,Plastic,Plastic
+2146,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_121.jpg,Plastic,Plastic,Plastic
+648,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_312.jpg,Glass,Glass,Glass
+2950,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_846.jpg,Plastic,Paper,Plastic
+2238,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_204.jpg,Plastic,Plastic,Plastic
+667,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_33.jpg,Glass,Glass,Glass
+2681,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_603.jpg,Plastic,Plastic,Plastic
+927,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_186.jpg,Metal,Plastic,Metal
+2052,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_488.jpg,Paper,Paper,Paper
+2287,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_249.jpg,Plastic,Paper,Plastic
+1512,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_712.jpg,Metal,Metal,Metal
+1829,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_287.jpg,Paper,Paper,Paper
+831,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_1.jpg,Metal,Metal,Metal
+1680,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_152.jpg,Paper,Paper,Paper
+1694,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_165.jpg,Paper,Paper,Paper
+332,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_399.jpg,Food Organics,Food Organics,Food Organics
+590,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_260.jpg,Glass,Glass,Glass
+306,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_375.jpg,Food Organics,Food Organics,Food Organics
+1929,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_377.jpg,Paper,Metal,Food Organics
+2250,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_215.jpg,Plastic,Plastic,Plastic
+2714,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_633.jpg,Plastic,Plastic,Plastic
+376,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_68.jpg,Food Organics,Food Organics,Food Organics
+1995,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_436.jpg,Paper,Paper,Paper
+216,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_294.jpg,Food Organics,Food Organics,Food Organics
+2027,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_465.jpg,Paper,Paper,Paper
+1909,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_359.jpg,Paper,Paper,Paper
+1179,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_412.jpg,Metal,Metal,Metal
+843,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_11.jpg,Metal,Plastic,Metal
+2710,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_63.jpg,Plastic,Plastic,Plastic
+668,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_330.jpg,Glass,Glass,Glass
+1089,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_331.jpg,Metal,Metal,Metal
+511,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_19.jpg,Glass,Glass,Glass
+2921,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_82.jpg,Plastic,Plastic,Plastic
+806,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_77.jpg,Glass,Glass,Glass
+2539,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_476.jpg,Plastic,Plastic,Plastic
+1652,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_127.jpg,Paper,Paper,Paper
+375,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_67.jpg,Food Organics,Food Organics,Food Organics
+2169,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_142.jpg,Plastic,Metal,Metal
+2942,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_839.jpg,Plastic,Plastic,Plastic
+1387,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_60.jpg,Metal,Plastic,Metal
+780,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_53.jpg,Glass,Glass,Glass
+2635,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_562.jpg,Plastic,Plastic,Plastic
+2132,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_109.jpg,Plastic,Paper,Paper
+2774,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_688.jpg,Plastic,Food Organics,Plastic
+2130,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_107.jpg,Plastic,Plastic,Plastic
+1847,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_302.jpg,Paper,Paper,Paper
+3037,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_95.jpg,Plastic,Plastic,Plastic
+869,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_133.jpg,Metal,Metal,Metal
+2525,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_463.jpg,Plastic,Plastic,Plastic
+2462,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_406.jpg,Plastic,Plastic,Plastic
+1058,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_303.jpg,Metal,Plastic,Plastic
+2770,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_684.jpg,Plastic,Plastic,Plastic
+1410,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_620.jpg,Metal,Food Organics,Metal
+1104,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_345.jpg,Metal,Metal,Metal
+1180,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_413.jpg,Metal,Metal,Metal
+315,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_383.jpg,Food Organics,Food Organics,Food Organics
+1084,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_327.jpg,Metal,Metal,Metal
+733,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_39.jpg,Glass,Glass,Glass
+2790,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_701.jpg,Plastic,Plastic,Plastic
+2322,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_280.jpg,Plastic,Metal,Paper
+2083,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_65.jpg,Paper,Paper,Paper
+1972,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_415.jpg,Paper,Paper,Paper
+1524,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_723.jpg,Metal,Metal,Metal
+1548,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_745.jpg,Metal,Metal,Metal
+1964,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_408.jpg,Paper,Paper,Paper
+3029,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_917.jpg,Plastic,Glass,Plastic
+2545,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_481.jpg,Plastic,Plastic,Plastic
+1844,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_30.jpg,Paper,Paper,Paper
+2510,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_45.jpg,Plastic,Plastic,Plastic
+2873,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_777.jpg,Plastic,Plastic,Plastic
+746,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_400.jpg,Glass,Plastic,Glass
+1862,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_316.jpg,Paper,Paper,Paper
+1378,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_592.jpg,Metal,Metal,Metal
+1699,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_17.jpg,Paper,Metal,Metal
+1977,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_42.jpg,Paper,Paper,Paper
+1777,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_24.jpg,Paper,Paper,Paper
+308,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_377.jpg,Food Organics,Food Organics,Food Organics
+1480,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_684.jpg,Metal,Metal,Metal
+2651,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_577.jpg,Plastic,Plastic,Plastic
+2777,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_690.jpg,Plastic,Plastic,Plastic
+2159,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_133.jpg,Plastic,Plastic,Plastic
+2903,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_803.jpg,Plastic,Plastic,Plastic
+1407,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_618.jpg,Metal,Metal,Metal
+1130,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_369.jpg,Metal,Metal,Metal
+241,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_316.jpg,Food Organics,Food Organics,Food Organics
+58,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_151.jpg,Food Organics,Food Organics,Food Organics
+2580,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_512.jpg,Plastic,Plastic,Plastic
+1055,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_300.jpg,Metal,Metal,Metal
+1441,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_649.jpg,Metal,Metal,Metal
+1641,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_117.jpg,Paper,Paper,Paper
+2329,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_287.jpg,Plastic,Food Organics,Plastic
+2562,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_497.jpg,Plastic,Plastic,Glass
+2087,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_69.jpg,Paper,Paper,Paper
+1336,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_554.jpg,Metal,Metal,Metal
+2900,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_800.jpg,Plastic,Plastic,Plastic
+2670,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_594.jpg,Plastic,Plastic,Plastic
+881,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_144.jpg,Metal,Paper,Paper
+21,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_118.jpg,Food Organics,Food Organics,Food Organics
+1704,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_174.jpg,Paper,Paper,Paper
+674,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_336.jpg,Glass,Glass,Glass
+1073,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_317.jpg,Metal,Metal,Metal
+475,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_157.jpg,Glass,Glass,Glass
+2698,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_619.jpg,Plastic,Plastic,Plastic
+1695,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_166.jpg,Paper,Paper,Paper
+2559,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_494.jpg,Plastic,Plastic,Plastic
+1240,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_468.jpg,Metal,Metal,Metal
+1156,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_392.jpg,Metal,Metal,Metal
+292,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_362.jpg,Food Organics,Food Organics,Food Organics
+506,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_185.jpg,Glass,Glass,Glass
+2637,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_564.jpg,Plastic,Plastic,Plastic
+2082,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_64.jpg,Paper,Paper,Paper
+2526,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_464.jpg,Plastic,Plastic,Plastic
+735,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_391.jpg,Glass,Glass,Glass
+2170,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_143.jpg,Plastic,Plastic,Plastic
+1376,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_590.jpg,Metal,Metal,Metal
+49,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_143.jpg,Food Organics,Food Organics,Food Organics
+1969,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_412.jpg,Paper,Paper,Paper
+2062,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_497.jpg,Paper,Paper,Paper
+171,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_253.jpg,Food Organics,Food Organics,Food Organics
+359,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_52.jpg,Food Organics,Food Organics,Food Organics
+2175,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_148.jpg,Plastic,Glass,Glass
+374,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_66.jpg,Food Organics,Food Organics,Food Organics
+1341,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_559.jpg,Metal,Metal,Metal
+2116,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_95.jpg,Paper,Paper,Paper
+414,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_101.jpg,Glass,Glass,Glass
+2284,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_246.jpg,Plastic,Glass,Metal
+1150,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_387.jpg,Metal,Plastic,Metal
+845,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_111.jpg,Metal,Metal,Metal
+2190,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_161.jpg,Plastic,Plastic,Metal
+1250,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_477.jpg,Metal,Metal,Metal
+468,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_150.jpg,Glass,Glass,Glass
+2802,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_712.jpg,Plastic,Paper,Plastic
+2107,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_87.jpg,Paper,Plastic,Plastic
+2461,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_405.jpg,Plastic,Metal,Metal
+1617,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_96.jpg,Metal,Metal,Metal
+690,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_350.jpg,Glass,Glass,Glass
+2109,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_89.jpg,Paper,Paper,Paper
+2662,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_587.jpg,Plastic,Plastic,Plastic
+1715,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_184.jpg,Paper,Paper,Paper
+2034,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_471.jpg,Paper,Paper,Paper
+87,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_178.jpg,Food Organics,Plastic,Food Organics
+2222,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_190.jpg,Plastic,Plastic,Plastic
+2362,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_316.jpg,Plastic,Plastic,Plastic
+1795,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_256.jpg,Paper,Metal,Paper
+309,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_378.jpg,Food Organics,Food Organics,Food Organics
+485,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_166.jpg,Glass,Glass,Glass
+1816,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_275.jpg,Paper,Paper,Paper
+47,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_141.jpg,Food Organics,Food Organics,Food Organics
+2882,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_785.jpg,Plastic,Plastic,Glass
+433,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_119.jpg,Glass,Food Organics,Glass
+1406,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_617.jpg,Metal,Metal,Metal
+765,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_418.jpg,Glass,Paper,Glass
+976,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_23.jpg,Metal,Metal,Metal
+1152,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_389.jpg,Metal,Metal,Metal
+2097,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_78.jpg,Paper,Paper,Paper
+161,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_244.jpg,Food Organics,Food Organics,Food Organics
+62,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_155.jpg,Food Organics,Food Organics,Food Organics
+354,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_48.jpg,Food Organics,Food Organics,Food Organics
+602,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_271.jpg,Glass,Glass,Glass
+151,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_235.jpg,Food Organics,Food Organics,Food Organics
+1103,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_344.jpg,Metal,Metal,Plastic
+1412,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_622.jpg,Metal,Metal,Metal
+207,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_286.jpg,Food Organics,Food Organics,Food Organics
+2441,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_388.jpg,Plastic,Paper,Plastic
+2234,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_200.jpg,Plastic,Metal,Metal
+688,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_349.jpg,Glass,Glass,Glass
+1471,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_676.jpg,Metal,Metal,Metal
+939,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_197.jpg,Metal,Metal,Metal
+2996,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_888.jpg,Plastic,Plastic,Plastic
+2682,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_604.jpg,Plastic,Plastic,Plastic
+2050,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_486.jpg,Paper,Paper,Paper
+2913,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_812.jpg,Plastic,Metal,Plastic
+1224,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_453.jpg,Metal,Metal,Metal
+1443,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_650.jpg,Metal,Metal,Metal
+166,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_249.jpg,Food Organics,Food Organics,Food Organics
+1905,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_355.jpg,Paper,Paper,Paper
+2070,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_53.jpg,Paper,Paper,Paper
+1712,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_181.jpg,Paper,Paper,Paper
+783,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_56.jpg,Glass,Glass,Glass
+2512,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_451.jpg,Plastic,Glass,Plastic
+1882,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_334.jpg,Paper,Paper,Paper
+1491,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_694.jpg,Metal,Metal,Metal
+606,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_275.jpg,Glass,Glass,Glass
+345,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_41.jpg,Food Organics,Food Organics,Food Organics
+800,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_71.jpg,Glass,Glass,Glass
+2579,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_511.jpg,Plastic,Glass,Plastic
+886,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_149.jpg,Metal,Metal,Metal
+864,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_129.jpg,Metal,Metal,Metal
+1923,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_371.jpg,Paper,Paper,Paper
+878,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_141.jpg,Metal,Plastic,Metal
+528,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Glass/Glass_204.jpg,Glass,Glass,Glass
+1300,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_521.jpg,Metal,Metal,Metal
+385,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_76.jpg,Food Organics,Food Organics,Food Organics
+1782,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_244.jpg,Paper,Paper,Paper
+1957,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_401.jpg,Paper,Paper,Paper
+1409,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_62.jpg,Metal,Plastic,Metal
+100,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Food Organics/Food Organics_19.jpg,Food Organics,Food Organics,Food Organics
+1767,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_230.jpg,Paper,Paper,Paper
+2498,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_439.jpg,Plastic,Plastic,Plastic
+1784,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_246.jpg,Paper,Paper,Paper
+905,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_166.jpg,Metal,Metal,Metal
+2024,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_462.jpg,Paper,Paper,Paper
+1576,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Metal/Metal_770.jpg,Metal,Metal,Metal
+2163,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Plastic/Plastic_137.jpg,Plastic,Metal,Plastic
+1856,/home/noman/Desktop/Academic/4-2/Lab/DL/Assignment 3/Waste/Paper/Paper_310.jpg,Paper,Paper,Paper
